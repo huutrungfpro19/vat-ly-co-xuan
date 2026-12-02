@@ -27,7 +27,7 @@ export default function Testimonials() {
   ]
 
   return (
-    <section id="testimonials" className="py-20 bg-white">
+    <section id="testimonials" className="py-20 bg-[#faf8f5]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">Học sinh & Phụ huynh nói gì?</h2>
         <p className="text-center text-navy-400 mb-12 max-w-2xl mx-auto">

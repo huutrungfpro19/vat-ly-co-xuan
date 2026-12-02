@@ -31,7 +31,7 @@ export default function Leaderboard() {
   const medals = ['🥇', '🥈', '🥉']
 
   return (
-    <section id="leaderboard" className="py-20 bg-white">
+    <section id="leaderboard" className="py-20 bg-[#faf8f5]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">🏆 Bảng xếp hạng</h2>
         <p className="text-center text-navy-400 mb-8">Top học sinh xuất sắc nhất tháng này</p>
