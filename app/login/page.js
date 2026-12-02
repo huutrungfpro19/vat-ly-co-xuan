@@ -17,10 +17,10 @@ export default function LoginPage() {
     setError('')
     setLoading(true)
     
-    const result = await login(email, password)
+    const result = login(email, password)
     
     if (result.success) {
-      router.push('/hoc-tap')
+      if (result.role === 'admin') { router.push('/admin') } else { router.push('/hoc-tap') }
     } else {
       setError(result.error)
     }
