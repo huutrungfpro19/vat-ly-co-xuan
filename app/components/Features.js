@@ -9,7 +9,7 @@ export default function Features() {
   ]
 
   return (
-    <section id="features" className="py-20 bg-[#faf8f5]">
+    <section id="features" className="py-20 bg-[#f0ebe3]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">Phương pháp giảng dạy</h2>
         <p className="text-center text-navy-400 mb-12 max-w-2xl mx-auto">

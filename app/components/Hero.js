@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 export default function Hero() {
   return (
-    <section className="pt-24 pb-20 bg-gradient-to-b from-primary-50/60 via-[#faf8f5] to-[#f7f5f2]">
+    <section className="pt-24 pb-20 bg-gradient-to-b from-primary-50/60 via-[[#f5f0e8] to-[[#ede8e1]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>

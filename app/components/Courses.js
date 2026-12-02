@@ -24,7 +24,7 @@ export default function Courses() {
   ]
 
   return (
-    <section id="courses" className="py-20 bg-[#f2efeb]">
+    <section id="courses" className="py-20 bg-[#e5dfd6]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">Khóa học</h2>
         <p className="text-center text-navy-400 mb-12 max-w-2xl mx-auto">

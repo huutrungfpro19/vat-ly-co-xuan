@@ -4,7 +4,7 @@
 
 @layer base {
   body {
-    @apply bg-[#f7f5f2] text-navy-800;
+    @apply bg-[#ede8e1] text-navy-800;
   }
 }
 
