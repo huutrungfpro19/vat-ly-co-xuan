@@ -112,7 +112,7 @@ export default function AdminStudents() {
           </div>
           {search && filtered.length === 0 && (
             <div className="p-8 text-center text-navy-400">
-              Không tìm thấy học sinh nào phù hợp với "{search}"
+              Không tìm thấy học sinh nào phù hợp với &ldquo;{search}&rdquo;
             </div>
           )}
         </div>
