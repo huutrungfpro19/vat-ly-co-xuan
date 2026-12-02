@@ -1,5 +1,6 @@
 import './globals.css'
 import { AuthProvider } from './lib/auth'
+import AppInit from './components/AppInit'
 
 export const metadata = {
   title: 'Lớp Vật Lý Cô Xuân - Luyện thi THPT Quốc gia',
@@ -11,7 +12,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="vi">
       <body className="antialiased">
-        <AuthProvider>{children}</AuthProvider>
+        <AuthProvider>
+          <AppInit>{children}</AppInit>
+        </AuthProvider>
       </body>
     </html>
   )
