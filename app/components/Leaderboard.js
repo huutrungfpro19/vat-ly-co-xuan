@@ -31,20 +31,20 @@ export default function Leaderboard() {
   const medals = ['🥇', '🥈', '🥉']
 
   return (
-    <section id="leaderboard" className="py-20 bg-gray-50">
+    <section id="leaderboard" className="py-20 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">🏆 Bảng xếp hạng</h2>
-        <p className="text-center text-gray-600 mb-8">Top học sinh xuất sắc nhất tháng này</p>
+        <p className="text-center text-navy-400 mb-8">Top học sinh xuất sắc nhất tháng này</p>
 
         <div className="flex justify-center space-x-2 mb-8">
           {['10', '11', '12'].map((tab) => (
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
-              className={`px-6 py-2 rounded-full font-semibold transition-all ${
+              className={`px-6 py-2 rounded-full font-semibold text-sm transition-all ${
                 activeTab === tab
-                  ? 'bg-primary-600 text-white shadow-lg'
-                  : 'bg-white text-gray-600 hover:bg-gray-100'
+                  ? 'bg-primary-600 text-white shadow-md'
+                  : 'bg-gray-100 text-navy-500 hover:bg-gray-200'
               }`}
             >
               Lớp {tab}
@@ -52,19 +52,19 @@ export default function Leaderboard() {
           ))}
         </div>
 
-        <div className="bg-white rounded-xl shadow-md overflow-hidden">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
           {data[activeTab].map((s, i) => (
-            <div key={i} className={`flex items-center px-6 py-4 ${i !== data[activeTab].length - 1 ? 'border-b' : ''} hover:bg-gray-50`}>
-              <div className="text-2xl w-10">{i < 3 ? medals[i] : <span className="text-gray-400 text-lg font-bold">{s.rank}</span>}</div>
+            <div key={i} className={`flex items-center px-6 py-4 ${i !== data[activeTab].length - 1 ? 'border-b border-gray-50' : ''} hover:bg-primary-50/30 transition-colors`}>
+              <div className="text-2xl w-10">{i < 3 ? medals[i] : <span className="text-navy-300 text-lg font-bold">{s.rank}</span>}</div>
               <div className="flex-1 ml-4">
-                <h4 className="font-semibold text-gray-900">{s.name}</h4>
-                <p className="text-sm text-gray-500">{s.school}</p>
+                <h4 className="font-semibold text-navy-900">{s.name}</h4>
+                <p className="text-sm text-navy-400">{s.school}</p>
               </div>
               <div className="text-right">
-                <span className={`text-xl font-bold ${s.avg >= 9.0 ? 'text-primary-600' : 'text-accent-500'}`}>
+                <span className={`text-xl font-bold ${s.avg >= 9.0 ? 'text-primary-600' : 'text-accent-600'}`}>
                   {s.avg.toFixed(1)}
                 </span>
-                <p className="text-xs text-gray-400">Điểm TB</p>
+                <p className="text-xs text-navy-300">Điểm TB</p>
               </div>
             </div>
           ))}

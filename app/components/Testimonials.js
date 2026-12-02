@@ -27,28 +27,28 @@ export default function Testimonials() {
   ]
 
   return (
-    <section id="testimonials" className="py-20 bg-gray-50">
+    <section id="testimonials" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">Học sinh & Phụ huynh nói gì?</h2>
-        <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+        <p className="text-center text-navy-400 mb-12 max-w-2xl mx-auto">
           Hàng trăm phụ huynh và học sinh tin tưởng lựa chọn
         </p>
         <div className="grid md:grid-cols-2 gap-8">
           {testimonials.map((t, i) => (
             <div key={i} className="card">
-              <div className="flex text-accent-400 mb-3">
+              <div className="flex text-accent-400 mb-3 text-sm">
                 {[...Array(t.rating)].map((_, j) => (
                   <span key={j}>⭐</span>
                 ))}
               </div>
-              <p className="text-gray-600 mb-4 italic">&ldquo;{t.content}&rdquo;</p>
+              <p className="text-navy-600 mb-4 italic leading-relaxed">&ldquo;{t.content}&rdquo;</p>
               <div className="flex items-center">
                 <div className="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center">
-                  <span className="text-primary-600 font-bold">{t.name[0]}</span>
+                  <span className="text-primary-700 font-bold text-sm">{t.name[0]}</span>
                 </div>
                 <div className="ml-3">
-                  <h4 className="font-semibold text-gray-900 text-sm">{t.name}</h4>
-                  <p className="text-xs text-gray-500">{t.role}</p>
+                  <h4 className="font-semibold text-navy-900 text-sm">{t.name}</h4>
+                  <p className="text-xs text-navy-400">{t.role}</p>
                 </div>
               </div>
             </div>

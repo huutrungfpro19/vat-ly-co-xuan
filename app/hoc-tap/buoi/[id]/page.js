@@ -61,8 +61,8 @@ Trong đó:
 
       <div className="bg-white rounded-xl shadow-sm mb-6">
         <div className="p-6 border-b">
-          <h1 className="text-xl font-bold text-gray-900">{lesson.title}</h1>
-          <p className="text-sm text-gray-500">📅 {lesson.date} • Buổi {lesson.id}</p>
+          <h1 className="text-xl font-bold text-navy-900">{lesson.title}</h1>
+          <p className="text-sm text-navy-400">📅 {lesson.date} • Buổi {lesson.id}</p>
         </div>
 
         <div className="p-6">
@@ -74,7 +74,7 @@ Trong đó:
           </div>
 
           <div className="prose max-w-none">
-            <h2 className="text-lg font-bold text-gray-900 mb-4">📝 Ghi chú bài giảng</h2>
+            <h2 className="text-lg font-bold text-navy-900 mb-4">📝 Ghi chú bài giảng</h2>
             <div className="bg-gray-50 rounded-lg p-6 whitespace-pre-wrap text-sm text-gray-700 leading-relaxed">
               {lesson.notes}
             </div>
@@ -84,12 +84,12 @@ Trong đó:
 
       <div className="bg-white rounded-xl shadow-sm">
         <div className="p-6 border-b">
-          <h2 className="text-lg font-bold text-gray-900">📝 Bài tập về nhà</h2>
+          <h2 className="text-lg font-bold text-navy-900">📝 Bài tập về nhà</h2>
         </div>
         <div className="divide-y">
           {lesson.homework.map((hw) => (
             <div key={hw.id} className="p-6">
-              <p className="font-medium text-gray-900 mb-3">
+              <p className="font-medium text-navy-900 mb-3">
                 <span className="text-primary-600 font-bold">Câu {hw.id}:</span> {hw.question}
               </p>
               <button

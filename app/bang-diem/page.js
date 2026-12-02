@@ -17,27 +17,27 @@ export default function ScoresPage() {
 
   const getScoreColor = (score) => {
     if (score >= 9) return 'text-green-600 bg-green-50'
-    if (score >= 8) return 'text-blue-600 bg-blue-50'
+    if (score >= 8) return 'text-primary-600 bg-primary-50'
     if (score >= 6.5) return 'text-yellow-600 bg-yellow-50'
     return 'text-red-600 bg-red-50'
   }
 
   return (
     <div>
-      <h1 className="text-2xl font-bold text-gray-900 mb-6">📊 Bảng điểm</h1>
+      <h1 className="text-2xl font-bold text-navy-900 mb-6">📊 Bảng điểm</h1>
 
       <div className="grid grid-cols-3 gap-4 mb-8">
         <div className="bg-white rounded-xl p-5 shadow-sm text-center">
           <div className="text-3xl font-bold text-primary-600">{summary.average}</div>
-          <div className="text-sm text-gray-500">Điểm trung bình</div>
+          <div className="text-sm text-navy-400">Điểm trung bình</div>
         </div>
         <div className="bg-white rounded-xl p-5 shadow-sm text-center">
           <div className="text-3xl font-bold text-green-600">{summary.above8}</div>
-          <div className="text-sm text-gray-500">Bài đạt 8+</div>
+          <div className="text-sm text-navy-400">Bài đạt 8+</div>
         </div>
         <div className="bg-white rounded-xl p-5 shadow-sm text-center">
           <div className="text-3xl font-bold text-gray-700">{summary.total}</div>
-          <div className="text-sm text-gray-500">Tổng bài KT</div>
+          <div className="text-sm text-navy-400">Tổng bài KT</div>
         </div>
       </div>
 
@@ -45,19 +45,19 @@ export default function ScoresPage() {
         <table className="w-full">
           <thead className="bg-gray-50">
             <tr>
-              <th className="text-left px-6 py-3 text-xs font-semibold text-gray-500 uppercase">Bài kiểm tra</th>
-              <th className="text-left px-6 py-3 text-xs font-semibold text-gray-500 uppercase">Ngày</th>
-              <th className="text-left px-6 py-3 text-xs font-semibold text-gray-500 uppercase">Loại</th>
-              <th className="text-right px-6 py-3 text-xs font-semibold text-gray-500 uppercase">Điểm</th>
+              <th className="text-left px-6 py-3 text-xs font-semibold text-navy-400 uppercase">Bài kiểm tra</th>
+              <th className="text-left px-6 py-3 text-xs font-semibold text-navy-400 uppercase">Ngày</th>
+              <th className="text-left px-6 py-3 text-xs font-semibold text-navy-400 uppercase">Loại</th>
+              <th className="text-right px-6 py-3 text-xs font-semibold text-navy-400 uppercase">Điểm</th>
             </tr>
           </thead>
           <tbody className="divide-y">
             {scores.map((s) => (
               <tr key={s.id} className="hover:bg-gray-50">
-                <td className="px-6 py-4 font-medium text-gray-900">{s.name}</td>
-                <td className="px-6 py-4 text-sm text-gray-500">{s.date}</td>
+                <td className="px-6 py-4 font-medium text-navy-900">{s.name}</td>
+                <td className="px-6 py-4 text-sm text-navy-400">{s.date}</td>
                 <td className="px-6 py-4">
-                  <span className="text-xs px-2 py-1 rounded-full bg-gray-100 text-gray-600">{s.type}</span>
+                  <span className="text-xs px-2 py-1 rounded-full bg-gray-100 text-navy-500">{s.type}</span>
                 </td>
                 <td className="px-6 py-4 text-right">
                   <span className={`font-bold text-lg px-3 py-1 rounded-lg ${getScoreColor(s.score)}`}>

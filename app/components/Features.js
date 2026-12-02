@@ -9,18 +9,20 @@ export default function Features() {
   ]
 
   return (
-    <section id="features" className="py-20 bg-gray-50">
+    <section id="features" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">Phương pháp giảng dạy</h2>
-        <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+        <p className="text-center text-navy-400 mb-12 max-w-2xl mx-auto">
           6 bước học tập hiệu quả giúp học sinh nắm vững kiến thức và tự tin trong mọi kỳ thi
         </p>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map((f, i) => (
             <div key={i} className="card group hover:-translate-y-1 transition-transform">
-              <div className="text-4xl mb-4">{f.icon}</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">{f.title}</h3>
-              <p className="text-gray-600">{f.desc}</p>
+              <div className="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center text-2xl mb-4 group-hover:bg-primary-100 transition-colors">
+                {f.icon}
+              </div>
+              <h3 className="text-lg font-bold text-navy-900 mb-2">{f.title}</h3>
+              <p className="text-navy-500 text-sm leading-relaxed">{f.desc}</p>
             </div>
           ))}
         </div>

@@ -25,15 +25,15 @@ export default function ProfilePage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold text-gray-900 mb-6">👤 Thông tin cá nhân</h1>
+      <h1 className="text-2xl font-bold text-navy-900 mb-6">👤 Thông tin cá nhân</h1>
 
       <div className="bg-white rounded-xl shadow-sm">
         <div className="p-6 border-b text-center">
           <div className="w-24 h-24 mx-auto bg-primary-100 rounded-full flex items-center justify-center text-5xl mb-4">
             👨‍🎓
           </div>
-          <h2 className="text-xl font-bold text-gray-900">{student.name}</h2>
-          <p className="text-gray-500">{student.school} - {student.class}</p>
+          <h2 className="text-xl font-bold text-navy-900">{student.name}</h2>
+          <p className="text-navy-400">{student.school} - {student.class}</p>
         </div>
 
         <div className="divide-y">
@@ -41,8 +41,8 @@ export default function ProfilePage() {
             <div key={i} className="flex items-center px-6 py-4">
               <span className="text-xl mr-4">{f.icon}</span>
               <div className="flex-1">
-                <p className="text-sm text-gray-500">{f.label}</p>
-                <p className="font-medium text-gray-900">{f.value}</p>
+                <p className="text-sm text-navy-400">{f.label}</p>
+                <p className="font-medium text-navy-900">{f.value}</p>
               </div>
             </div>
           ))}
