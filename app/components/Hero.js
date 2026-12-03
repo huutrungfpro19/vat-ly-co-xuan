@@ -18,7 +18,7 @@ export default function Hero() {
               Phương pháp giảng dạy độc quyền, giúp hàng trăm học sinh đạt điểm 8+ trong kỳ thi THPT Quốc gia. Học thật, hiểu thật, điểm thật!
             </p>
             <div className="flex flex-wrap gap-4 mb-12">
-              <a href="#courses" className="btn-primary">Xem khóa học</a>
+              <a href="#features" className="btn-primary">Xem phương pháp</a>
               <a href="https://zalo.me/0123456789" target="_blank" className="btn-outline">
                 💬 Tư vấn Zalo
               </a>

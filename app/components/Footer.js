@@ -34,7 +34,6 @@ export default function Footer() {
               <h4 className="text-white font-semibold mb-4">Liên kết</h4>
               <ul className="space-y-2 text-sm">
                 <li><a href="#features" className="hover:text-primary-300 transition-colors">Phương pháp</a></li>
-                <li><a href="#courses" className="hover:text-primary-300 transition-colors">Khóa học</a></li>
                 <li><a href="#about" className="hover:text-primary-300 transition-colors">Giới thiệu</a></li>
                 <li><Link href="/login" className="hover:text-primary-300 transition-colors">Đăng nhập</Link></li>
               </ul>

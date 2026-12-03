@@ -7,7 +7,6 @@ export default function Navbar() {
 
   const navLinks = [
     { href: '#features', label: 'Phương pháp' },
-    { href: '#courses', label: 'Khóa học' },
     { href: '#leaderboard', label: 'Bảng xếp hạng' },
     { href: '#about', label: 'Giới thiệu' },
     { href: '#testimonials', label: 'Nhận xét' },
